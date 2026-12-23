@@ -1,0 +1,45 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://dreamisop.github.io/</loc>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha1.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha2.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha3.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha4.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha5.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha6.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 6</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha7.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 7</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha8.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dreamisop.github.io/assets/gallary/taha9.png</image:loc>
+      <image:title>Mohammad Taha Hashmi - Photo 9</image:title>
+    </image:image>
+  </url>
+</urlset>
