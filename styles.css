@@ -69,3 +69,45 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* THREE-YEAR SENIOR PREFECT TIMELINE */
+.prefect-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin: 18px 0 24px;
+}
+
+.prefect-timeline figure {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+}
+
+.prefect-timeline img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.prefect-timeline figcaption {
+  padding: 9px 3px;
+  text-align: center;
+  color: var(--cyan);
+  font: 9px var(--mono);
+  letter-spacing: .08em;
+}
+
+@media (max-width: 380px) {
+  .prefect-timeline {
+    gap: 5px;
+  }
+
+  .prefect-timeline figcaption {
+    font-size: 8px;
+  }
+}
